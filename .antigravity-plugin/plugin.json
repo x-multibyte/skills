@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "x-multibyte-skills",
+  "displayName": "x-multibyte Skills",
+  "version": "0.1.0",
+  "description": "A collection of reusable AI coding agent skills, references, and helper scripts maintained by x-multibyte.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "x-multibyte",
+    "url": "https://github.com/x-multibyte"
+  },
+  "homepage": "https://github.com/x-multibyte/skills",
+  "repository": "https://github.com/x-multibyte/skills",
+  "keywords": [
+    "skills",
+    "x-multibyte",
+    "workflows",
+    "developer-tools"
+  ]
+}
